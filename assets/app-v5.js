@@ -35,16 +35,16 @@
 
   /* v5 — 카테고리별 맥락 추천 순서 (앞일수록 우선). 뒤의 두 카테고리는 교차 추천 */
   var CATEGORY_PICKS = {
-    "육아·키즈": ["pick-ctee-118280", "pick-kmong-882848"],
-    "어른·건강": ["pick-kmong-874932", "pick-bookk-707177", "pick-kmong-888393", "pick-etsy-4644509753"],
+    "육아·키즈": ["pick-kmong-882848"],
+    "어른·건강": ["pick-kmong-874932", "pick-bookk-707177", "pick-kmong-888393", "pick-etsy-4644509753", "pick-bookk-739342"],
     "살림·주방": ["pick-etsy-4628494468", "pick-kmong-876409"],
     "리빙·가전": ["pick-kmong-876409", "pick-bookk-707177"],
     "식품·간편식": ["pick-kmong-876409", "pick-bookk-707177"],
     "뷰티·패션": ["pick-bookk-707177", "pick-etsy-4644509753"]
   };
-  /* 어른·건강은 카테고리 일치 상품이 4종 -> 키워드 일치가 없으면 딜 id 기준으로 고르게 순환 노출 */
+  /* 어른·건강은 카테고리 일치 상품이 5종 -> 키워드 일치가 없으면 딜 id 기준으로 고르게 순환 노출 */
   var CATEGORY_ROTATE = {
-    "어른·건강": ["pick-kmong-874932", "pick-bookk-707177", "pick-etsy-4644509753", "pick-kmong-888393"]
+    "어른·건강": ["pick-kmong-874932", "pick-bookk-707177", "pick-etsy-4644509753", "pick-kmong-888393", "pick-bookk-739342"]
   };
 
   var QUICK_DEFS = [

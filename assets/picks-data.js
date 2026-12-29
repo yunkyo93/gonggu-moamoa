@@ -10,17 +10,18 @@
 
   window.GONGGU_PICKS = [
     {
-      id: "pick-ctee-118280",
-      platform: "크티",
-      platformId: "118280",
-      fullTitle: "하루 한 장 한글 떼기 STEP 1 — 첫 자음·모음부터 첫 낱말 읽기까지 (A4 48쪽)",
-      shortTitle: "하루 한 장 한글 떼기 STEP 1",
-      shortDesc: "만 5~7세 · 40일 완성 · A4 48쪽 PDF",
-      priceText: "9,900원",
-      url: "https://ctee.kr/item/store/118280",
-      image: "assets/picks/ctee-118280.jpg",
-      categoryMatch: "육아·키즈",
-      keywords: ["한글", "학습", "낱말", "읽기", "교육", "예비초등", "그림자극장", "사운드북", "클레이", "촉감"]
+      id: "pick-bookk-739342",
+      platform: "부크크",
+      platformId: "739342",
+      fullTitle: "큰 글씨 파크골프 올인원 완전정복",
+      shortTitle: "큰 글씨 파크골프 올인원 완전정복",
+      shortDesc: "룰 15선 · 벌타 20선 · 코스 공략 · 큰 글씨 17pt",
+      priceText: "24,900원",
+      url: "https://bookk.co.kr/bookStore/6b28f438001bb08ef77e740f",
+      image: "assets/picks/bookk-739342.jpg",
+      categoryMatch: "어른·건강",
+      fit: "contain",
+      keywords: ["파크골프", "골프", "구장", "예약", "관절", "무릎", "어르신", "큰글씨", "기록장"]
     },
     {
       id: "pick-kmong-874932",
